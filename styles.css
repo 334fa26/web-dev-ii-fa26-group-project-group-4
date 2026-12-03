@@ -113,6 +113,16 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
+.bakery-link:link,
+.bakery-link:visited {
+    color: #2c2725;
+}
+.bakery-link:hover {
+    color: #96584e;
+}
+.bakery-link:active {
+    color: #2c2725;
+}
 /* Navigation Container */
 body > header {
     position: relative;
